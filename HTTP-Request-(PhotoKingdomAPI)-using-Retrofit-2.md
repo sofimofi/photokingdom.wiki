@@ -7,7 +7,7 @@ service = RetrofitServiceGenerator.createService(PhotoKingdomService.class);
 ```
 
 # PhotoKingdomService
-This interface defines HTTP requests for Retrofit 2.
+This interface defines HTTP requests for [Retrofit 2](http://square.github.io/retrofit/).
 
 ## Declaration
 ```java
